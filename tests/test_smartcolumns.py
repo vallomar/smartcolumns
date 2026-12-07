@@ -13,6 +13,9 @@ class CleanColNameTests(unittest.TestCase):
     def test_accepts_non_string_values(self):
         self.assertEqual(clean_col_name(2024), "2024")
 
+    def test_keeps_punctuation_other_than_underscores(self):
+        self.assertEqual(clean_col_name("Decision!!!"), "decision!!!")
+
 
 class DetectColumnsTests(unittest.TestCase):
     def test_detects_score_and_decision_columns(self):
