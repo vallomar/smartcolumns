@@ -63,10 +63,10 @@ cleaned = [clean_col_name(col) for col in columns]
 print(cleaned)
 
 # Output:
-# ['nom fr', 'moy bac', 'decision']
+# ['nom fr', 'moy bac', 'decision!!!']
 ```
 
-`detect_columns()` identifies what each column represents, while `clean_col_name()` removes unnecessary spaces and special characters.
+`detect_columns()` identifies what each column represents, while `clean_col_name()` lowercases a name, trims it and turns separators like underscores into spaces.
 
 ## Canonical names
 
