@@ -68,6 +68,35 @@ print(cleaned)
 
 `detect_columns()` identifies what each column represents, while `clean_col_name()` lowercases a name, trims it and turns separators like underscores into spaces.
 
+## Excel example: filter wilayas and sort by population
+
+This example uses fictional wilayas and made-up values. Enter population as a number and record the most-used language in its own column. Don't infer it from the wilaya name.
+
+| Wilaya | Population | Most-used language |
+| --- | ---: | --- |
+| Wilaya A | 12000 | Hassaniya |
+| Wilaya B | 25000 | Pulaar |
+| Wilaya C | 18000 | Hassaniya |
+
+1. Select the whole range, including the headers, and choose **Data > Filter**.
+2. To show the Hassaniya example, open the **Most-used language** dropdown and select only **Hassaniya**.
+3. Open the **Population** dropdown and choose **Sort Largest to Smallest**.
+
+### Excel summary: Hassaniya
+
+Use the filtered table as the main summary in your Excel workbook. With the Hassaniya filter on and no Wilaya filter, the summary looks like this:
+
+| Wilaya | Population | Most-used language |
+| --- | ---: | --- |
+| Wilaya C | 18000 | Hassaniya |
+| Wilaya A | 12000 | Hassaniya |
+
+### Choose a wilaya
+
+4. To narrow the summary further, open the **Wilaya** dropdown and select the wilaya you want. With **Hassaniya** still selected, choosing **Wilaya C** leaves only that row. To choose a wilaya outside the Hassaniya results, clear the **Most-used language** filter first, then choose the wilaya from the full list.
+
+Excel filters and sorts the rows. `smartcolumns` detects and normalizes column names; it doesn't filter rows, infer languages, or create dashboards.
+
 ## Canonical names
 
 `student_id`, `name_fr`, `name_ar`, `score`, `decision`, `wilaya_fr`, `wilaya_ar`, `school`, `series`, `birth_date`, `birth_place_fr`, `birth_place_ar`. The keyword lists are in `smartcolumns.COLUMN_PATTERNS`.
